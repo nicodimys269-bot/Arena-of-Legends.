@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arena of Legends</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #111018;
+  color: #eee9df;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  text-align: center;
+  background: #1c1925;
+  border-bottom: 1px solid #57452f;
+}
+
+h1 { color: #d6ad70; }
+
+main {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h2 { font-size: 32px; }
+
+p {
+  color: #b8b1a7;
+  line-height: 1.6;
+}
+
+button {
+  background: #a8783d;
+  color: white;
+  border: 0;
+  padding: 14px 25px;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover { background: #c39253; }
+
+footer {
+  text-align: center;
+  color: #777;
+  padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ARENA OF LEGENDS</h1>
+  <p>Создай своего бойца. Напиши свою легенду.</p>
+</header>
+
+<main>
+  <h2>Добро пожаловать на арену</h2>
+  <p>
+    Создавай уникальных воинов,
+    развивай способности и сражайся
+    с другими бойцами.
+  </p>
+
+  <button onclick="alert('Создание бойца скоро откроется!')">
+    Создать бойца
+  </button>
+</main>
+
+<footer>
+  Arena of Legends © 2026
+</footer>
+
+</body>
+</html>
